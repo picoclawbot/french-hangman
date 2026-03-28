@@ -1,0 +1,3 @@
+# User Memory
+
+- Nickname: Seahope
