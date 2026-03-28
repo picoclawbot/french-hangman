@@ -97,4 +97,5 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-*Happy gaming and bon courage avec votre français!* 🇫🇷
+*Happy gaming and bon courage avec votre français!* 🇫🇷## Workspace Update
+This branch contains the latest workspace tarballs and configuration.
